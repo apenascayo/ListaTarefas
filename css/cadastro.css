@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+#bodyCadastro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#headerCadastro {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: #424242a2;
+}
+
+#linkEntrar {
+    display: flex;
+    gap: 5px;
+    color: #afafaf;
+    font-size: 13px;
+}
+
+#conteudoCadastro {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+#cardCadastro {
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    border-radius: 8px 0px;
+    background: #424242a2;
+}
+
+#cardCadastro h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+#cardCadastro > p {
+    margin: 0;
+    color: #afafaf;
+    font-size: 13px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 13px;
+}
+
+input,
+button {
+    width: 100%;
+    height: 40px;
+    border: 0;
+    border-radius: 6px 0px;
+}
+
+input {
+    padding: 0 10px;
+}
+
+button {
+    margin-top: 8px;
+    color: #ffffff;
+    background: #514f53;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6c6a6e;
+    color: black;
+}
+
+#ContainerFoto {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    height: 88px;
+    background: #424242a2;  
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 4px;
+    font-size: 12px;
+}
+
+#fotoPerfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#previewFoto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+a {
+    color: #afafaf;
+    text-decoration: none;
+}
+
+#rodapeCadastro {
+    padding-top: 12px;
+    text-align: center;
+}

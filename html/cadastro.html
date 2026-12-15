@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IhEsqueci</title>
+    <link rel="stylesheet" href="../css/cadastro.css">
+</head>
+<body>
+    <div id="bodyCadastro">
+        <main id="conteudoCadastro">
+            <section id="cardCadastro">
+                <h2>Criar Conta</h2>
+                <form>
+                   <div id="ContainerFoto">
+                    <div id="fotoPerfil">
+                    <span id="iconeCamera">Câmera</span>
+                    <img id="previewFoto" alt="Foto de perfil">
+                    </div>
+                    <input type="file" id="inputFoto" name="foto" accept="image/*"></div>
+                    <label for="nomeUsuario">Nome de usuário</label>
+                    <input type="text" id="nomeCadastro" name="nomeUsuario" placeholder="Digite seu nome de usuário">
+                    <label for="emailCadastro">E-mail</label>
+                    <input type="email" id="emailCadastro" name="email" placeholder="Digite seu e-mail">
+                    <label for="senhaCadastro">Senha</label>
+                    <input type="password" id="senhaCadastro" name="senha" placeholder="Digite sua senha">
+                  <button type="button" onclick="criarConta()">Criar Conta</button>
+                </form>
+                    <p id="rodapeCadastro">
+                    Já possui uma conta?
+                    <a href="../index.html">Faça login</a>
+                </p>
+            </section>
+        </main>
+    </div>
+<script src="/js/database.js"></script>
+<script src="/js/adicionarFoto.js"></script>
+</body>
+</html>
