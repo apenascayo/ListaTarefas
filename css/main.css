@@ -13,7 +13,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-#bodyLogin {
+#containerLogin {
     width: 320px;
     display: flex;
     flex-direction: column;
@@ -27,7 +27,7 @@ body {
 #inputsLogin,
 .form-heading,
 .input-group,
-#bodyLogin {
+#containerLogin {
     display: flex;
     flex-direction: column;
 }
@@ -50,7 +50,7 @@ body {
 }
 
 input,
-#buttonLogin {
+#btlogin {
     width: 100%;
     height: 40px;
     border: 0;
@@ -61,7 +61,7 @@ input {
     padding: 0 10px;
 }
 
-#buttonLogin {
+#btlogin {
     color: #ffffff;
     background: #514f53;
     cursor: pointer;
@@ -70,7 +70,7 @@ input {
     justify-content: center;
 }
 
-#buttonLogin:hover {
+#btlogin:hover {
     background: #6c6a6e;
     color: black;
 }

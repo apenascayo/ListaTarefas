@@ -7,17 +7,16 @@
     <link rel="stylesheet" href="/css/main.css">
 </head>
 <body>
-    <div id="bodyLogin">
+    <div id="containerLogin">
         <div id="headerLogin">IhEsqueci</div>
         <div id="inputsLogin">
-            <input type="email" name="email" id="inputemaillogin" placeholder="seu@email aqui">
-            <input type="password" name="password" id="inputpasswordlogin" placeholder="sua senha aqui">
+            <input type="email" name="email" id="emailLogin" placeholder="seu@email aqui">
+            <input type="password" name="password" id="senhaLogin" placeholder="sua senha aqui">
         </div>
-        <div id="buttonLogin">Entrar</div>
+       <button id="btlogin" onclick="login()">Entrar</button>
         <a href="/html/cadastro.html">Ou crie uma nova conta</a>
     </div>
-    <div id="bodyCriacaoConta">
-
-    </div>
+<script src="/js/login.js"></script>
+<script src="/js/criarConta.js"></script>
 </body>
 </html>
